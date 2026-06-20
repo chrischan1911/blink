@@ -21,7 +21,7 @@ static struct {
 };
 
 /* Track previous green state for UART duplicate suppression (FR-3.3). */
-static bool s_green_prev_state = false;
+static led_state_t s_green_prev_state = LED_STATE_LOW;
 
 /**
  * esp_timer periodic callback — fires every TICK_INTERVAL_US (1 ms).
