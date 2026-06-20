@@ -1,0 +1,7 @@
+build/
+*.pyc
+__pycache__/
+blink-led/build/
+blink-led/sdkconfig.default
+.clangd
+.compile_commands.json
