@@ -56,7 +56,7 @@ esp_err_t blink_sched_init(void)
         .callback      = &s_tick_callback,
         .name          = "blink_scheduler",
         .arg           = NULL,
-        .dispatch_method = ESP_TIMER_TASK,  /* Fire in timer ISR (no heap alloc in callback) */
+        .dispatch_method = ESP_TIMER_TASK,  /* Fires in background FreeRTOS task (not raw ISR) */
     };
 
     esp_err_t ret = esp_timer_create(&timer_conf, &s_tick_timer);
